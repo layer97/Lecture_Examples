@@ -1,0 +1,9 @@
+@startuml
+Pipeline --> Parser
+Pipeline --> Severity
+Pipeline --> Formatter
+Pipeline --> ISink
+MemorySink --|> ISink
+ConsoleSink --|> ISink
+FileSink --|> ISink
+@enduml
