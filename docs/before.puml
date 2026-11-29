@@ -1,0 +1,5 @@
+@startuml
+LogProcessingModule --> StreamWriter
+LogProcessingModule --> FakeDbConnection
+LogProcessingModule --> LogRecord
+@enduml

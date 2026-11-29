@@ -1,0 +1,7 @@
+@startuml
+Hero --> HeroFactory
+HeroFactory --> Weapon
+HeroFactory --> Movement
+VoinFactory --|> HeroFactory
+ElfFactory --|> HeroFactory
+@enduml
