@@ -1,0 +1,15 @@
+Test run for /workspace/scratch/477fe58f2000/LogHubRepo/LogHub/Tests/bin/Debug/net10.0/LogHub.Tests.dll (.NETCoreApp,Version=v10.0)
+VSTest version 18.0.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+  Failed ClassicReader [9 ms]
+  Error Message:
+   Assert.IsNull failed. 
+  Stack Trace:
+     at ConfigTests.ClassicReader() in /workspace/scratch/477fe58f2000/LogHubRepo/LogHub/Tests/ConfigTests.cs:line 8
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+
+
+Failed!  - Failed:     1, Passed:     1, Skipped:     0, Total:     2, Duration: 35 ms - LogHub.Tests.dll (net10.0)

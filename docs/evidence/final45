@@ -1,0 +1,10 @@
+  LogHub -> /workspace/scratch/477fe58f2000/LogHubRepo/LogHub/App/bin/Debug/net10.0/LogHub.dll
+  LogHub.Tests -> /workspace/scratch/477fe58f2000/LogHubRepo/LogHub/Tests/bin/Debug/net10.0/LogHub.Tests.dll
+Test run for /workspace/scratch/477fe58f2000/LogHubRepo/LogHub/Tests/bin/Debug/net10.0/LogHub.Tests.dll (.NETCoreApp,Version=v10.0)
+VSTest version 18.0.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+  Skipped ClassicReader
+
+Passed!  - Failed:     0, Passed:     9, Skipped:     1, Total:    10, Duration: 80 ms - LogHub.Tests.dll (net10.0)
